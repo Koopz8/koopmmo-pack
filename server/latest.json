@@ -1,8 +1,8 @@
 {
-  "version": "0.93.0",
-  "jar": "KoopMMO-0.93.0.jar",
-  "sha1": "11564aa50db51d2cc1fbcf570594ef90be738826",
+  "version": "0.94.0",
+  "jar": "KoopMMO-0.94.0.jar",
+  "sha1": "f3c758515310c143721a87194ceb0f9ffed8ef48",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum gore: severed limbs are real body parts that fly and bounce with physics, bodies lie still when the crew drags them, the announcer is calmer and readable, and blood now arcs, splatters, streaks, pools and dries darker. Includes a new resource pack."
+  "notes": "Pipe smoke rings look much better: they hold their shape, widen and drift up, and briar pipes blow a second ring through the first."
 }
