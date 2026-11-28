@@ -1,8 +1,8 @@
 {
-  "version": "0.90.0",
-  "jar": "KoopMMO-0.90.0.jar",
-  "sha1": "e8f819a0d8ee1099eda0292730c6ec3ffa3c6686",
+  "version": "0.90.1",
+  "jar": "KoopMMO-0.90.1.jar",
+  "sha1": "f99e4170b4329f28607334cf0af41ed866419a60",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "The Colosseum is open! A Roman arena on a new sky island next to spawn: AI gladiators, beasts and monsters fight every 10 minutes. Watch from the stands (/arena tp) and bet Coin on Red or Blue with the Bookmaker (/bet). Grand Games every Saturday evening."
+  "notes": "Colosseum fights overhauled: faster gladiators with lunges, footwork and signature moves (shield bash, cleave, net, flurry, volleys, charges, slams), blood and gore (turn it off with /arena gore), a live announcer, damage numbers, and the arena is lit at night. Bets open 60s before each fight, fights every 6 minutes."
 }
