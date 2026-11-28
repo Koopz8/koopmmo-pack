@@ -1,7 +1,7 @@
 {
   "version": "0.94.0",
   "jar": "KoopMMO-0.94.0.jar",
-  "sha1": "ecdf6d729b002f7afe600e727d7f59c0bde87172",
+  "sha1": "f3c758515310c143721a87194ceb0f9ffed8ef48",
   "restart": "when-empty",
   "countdown": 120,
   "notes": "Pipe smoke rings look much better: they hold their shape, widen and drift up, and briar pipes blow a second ring through the first."
