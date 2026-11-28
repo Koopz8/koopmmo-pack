@@ -1,8 +1,8 @@
 {
-  "version": "0.90.1",
-  "jar": "KoopMMO-0.90.1.jar",
-  "sha1": "f99e4170b4329f28607334cf0af41ed866419a60",
+  "version": "0.91.0",
+  "jar": "KoopMMO-0.91.0.jar",
+  "sha1": "e96e0a0c7b4ab13cbfbec90f170e29e75f66ab87",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum fights overhauled: faster gladiators with lunges, footwork and signature moves (shield bash, cleave, net, flurry, volleys, charges, slams), blood and gore (turn it off with /arena gore), a live announcer, damage numbers, and the arena is lit at night. Bets open 60s before each fight, fights every 6 minutes."
+  "notes": "Sims overhaul: 106 new sims who start at level 1 with nothing and grind for their tools, weapons and armour; up to 32 online. Sims hold grudges, argue and swear in chat (star it out in /settings), settle feuds in real fights on the roads, turn PVP on once geared (and fight back if you attack them with PVP on), and visit the Colosseum to watch and bet."
 }
