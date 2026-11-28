@@ -1,8 +1,8 @@
 {
-  "version": "0.91.1",
-  "jar": "KoopMMO-0.91.1.jar",
-  "sha1": "884a731e12cc93c2aa5508ad6672236f90e14ce5",
+  "version": "0.92.0",
+  "jar": "KoopMMO-0.92.0.jar",
+  "sha1": "4999610777c0d703dea7798a3848ac75c2a51847",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum cleanup crew: after every fight the arena hands come out of the gates, drag the bodies away, pick up the limbs and scrub the blood off the sand."
+  "notes": "Admin panel button: owners and admins now have a glowing Admin Panel star in the crafting slot of their inventory (E). Click it to open the panel. Regular players never see it."
 }
