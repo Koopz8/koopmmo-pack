@@ -1,8 +1,8 @@
 {
-  "version": "0.92.0",
-  "jar": "KoopMMO-0.92.0.jar",
-  "sha1": "4999610777c0d703dea7798a3848ac75c2a51847",
+  "version": "0.93.0",
+  "jar": "KoopMMO-0.93.0.jar",
+  "sha1": "11564aa50db51d2cc1fbcf570594ef90be738826",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Admin panel button: owners and admins now have a glowing Admin Panel star in the crafting slot of their inventory (E). Click it to open the panel. Regular players never see it."
+  "notes": "Colosseum gore: severed limbs are real body parts that fly and bounce with physics, bodies lie still when the crew drags them, the announcer is calmer and readable, and blood now arcs, splatters, streaks, pools and dries darker. Includes a new resource pack."
 }
