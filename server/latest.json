@@ -1,8 +1,8 @@
 {
-  "version": "0.89.1",
-  "jar": "KoopMMO-0.89.1.jar",
-  "sha1": "9590d471896ec4bac23249a7b607a205478789c6",
+  "version": "0.90.0",
+  "jar": "KoopMMO-0.90.0.jar",
+  "sha1": "e8f819a0d8ee1099eda0292730c6ec3ffa3c6686",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Saltmere's north shore is land again: the flooded bay the town build cut out of the coast is filled in with a beach, the junk floating in the water around town is gone, and both roads now run over solid ground right up to the north gate."
+  "notes": "The Colosseum is open! A Roman arena on a new sky island next to spawn: AI gladiators, beasts and monsters fight every 10 minutes. Watch from the stands (/arena tp) and bet Coin on Red or Blue with the Bookmaker (/bet). Grand Games every Saturday evening."
 }
