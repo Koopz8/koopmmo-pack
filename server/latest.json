@@ -1,8 +1,8 @@
 {
-  "version": "0.94.0",
-  "jar": "KoopMMO-0.94.0.jar",
-  "sha1": "f3c758515310c143721a87194ceb0f9ffed8ef48",
+  "version": "0.94.1",
+  "jar": "KoopMMO-0.94.1.jar",
+  "sha1": "135cb45156250c4338cdb140bd1bb25d4eea0599",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Pipe smoke rings look much better: they hold their shape, widen and drift up, and briar pipes blow a second ring through the first."
+  "notes": "Colosseum: the gates now drop behind the fighters once everyone is out on the sand, so fights no longer drift back into the tunnels."
 }
