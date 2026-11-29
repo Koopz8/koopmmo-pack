@@ -1,8 +1,8 @@
 {
-  "version": "0.95.0",
-  "jar": "KoopMMO-0.95.0.jar",
-  "sha1": "98654db4cbf8ac53aee2abf7d54b8dd52961e7ad",
+  "version": "0.95.1",
+  "jar": "KoopMMO-0.95.1.jar",
+  "sha1": "1f0677d2d5b4309a069dfd8c141a67370ff5f0b9",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Koop Metro: a private subway deep underground linking spawn, the towns, the landmarks and Koop's Hold. Staff and trusted players only (/metro trust <name>). The tunnels dig themselves in the background after the update."
+  "notes": "Colosseum TV: hang a live screen of the arena on any wall (owner: look at a wall, /mmo colosseum tv). It shows a real camera picture of the fight as it happens: the real arena, every gladiator in their own skin and armour, the beasts and bosses, the blood. The first time, the server downloads the Minecraft textures from Mojang once (about 30 MB)."
 }
