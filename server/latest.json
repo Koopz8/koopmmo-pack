@@ -1,8 +1,8 @@
 {
-  "version": "0.95.2",
-  "jar": "KoopMMO-0.95.2.jar",
-  "sha1": "2039d29ca3a8bef53e504d303f8e35ae63ca94b9",
+  "version": "0.96.1",
+  "jar": "KoopMMO-0.96.1.jar",
+  "sha1": "4c84170fd18237672098c98fe994062822d169fd",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum TV is smoother: 10 pictures a second (was 4), and the camera holds steady so it sends far less data."
+  "notes": "Colosseum TV is smoother: 20 pictures a second (was 4), and the camera holds steady so it sends far less data. Includes 0.96.0 (base room labels can be hidden)."
 }
