@@ -1,8 +1,8 @@
 {
-  "version": "0.95.1",
-  "jar": "KoopMMO-0.95.1.jar",
-  "sha1": "1f0677d2d5b4309a069dfd8c141a67370ff5f0b9",
+  "version": "0.96.0",
+  "jar": "KoopMMO-0.96.0.jar",
+  "sha1": "e23424feb1abca9f6eee6facdd2a5c7b926e143c",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum TV: hang a live screen of the arena on any wall (owner: look at a wall, /mmo colosseum tv). It shows a real camera picture of the fight as it happens: the real arena, every gladiator in their own skin and armour, the beasts and bosses, the blood. The first time, the server downloads the Minecraft textures from Mojang once (about 30 MB)."
+  "notes": "Bases: the floating room names and signs are gone from your base. Want them back? /base labels on (and /base labels off hides them again)."
 }
