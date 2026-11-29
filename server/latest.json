@@ -1,8 +1,8 @@
 {
-  "version": "0.96.0",
-  "jar": "KoopMMO-0.96.0.jar",
-  "sha1": "e23424feb1abca9f6eee6facdd2a5c7b926e143c",
+  "version": "0.95.2",
+  "jar": "KoopMMO-0.95.2.jar",
+  "sha1": "2039d29ca3a8bef53e504d303f8e35ae63ca94b9",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Bases: the floating room names and signs are gone from your base. Want them back? /base labels on (and /base labels off hides them again)."
+  "notes": "Colosseum TV is smoother: 10 pictures a second (was 4), and the camera holds steady so it sends far less data."
 }
