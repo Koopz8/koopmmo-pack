@@ -1,8 +1,8 @@
 {
   "version": "0.95.1",
   "jar": "KoopMMO-0.95.1.jar",
-  "sha1": "d2d06dc6b86ac99bbb14467300585fd1270a5716",
+  "sha1": "1f0677d2d5b4309a069dfd8c141a67370ff5f0b9",
   "restart": "when-empty",
   "countdown": 120,
-  "notes": "Colosseum TV: hang a live screen of the arena on any wall (owner: look at a wall, /mmo colosseum tv). It shows the fights as they happen, with the score, the announcer, the next matchup and odds."
+  "notes": "Colosseum TV: hang a live screen of the arena on any wall (owner: look at a wall, /mmo colosseum tv). It shows a real camera picture of the fight as it happens: the real arena, every gladiator in their own skin and armour, the beasts and bosses, the blood. The first time, the server downloads the Minecraft textures from Mojang once (about 30 MB)."
 }
